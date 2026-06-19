@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logeswaran K — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo"><span class="bracket">&lt;</span>Logeswaran K<span class="bracket">/&gt;</span></div>
+      <div class="navlinks">
+        <a href="#skills"><span class="num">01</span><span class="label">Skills</span></a>
+        <a href="#projects"><span class="num">02</span><span class="label">Projects</span></a>
+        <a href="#experience"><span class="num">03</span><span class="label">Experience</span></a>
+        <a href="#certs"><span class="num">04</span><span class="label">Certifications</span></a>
+        <a href="#contact"><span class="num">05</span><span class="label">Contact</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="terminal-title">resume_parser.py — output</span>
+          </div>
+          <div class="terminal-body">
+            <div class="parse-line l1">$ python parse.py --input resume.pdf</div>
+            <div class="parse-line l2">scanning document<span class="ok">… done</span></div>
+            <div class="parse-line l3">extracting fields <span class="ok">[name, role, location, stack]</span></div>
+
+            <div class="profile-layout">
+              <div class="profile-card reveal">
+                <img src="assets/images/logesh_pic.png" alt="Logeswaran K" />
+              </div>
+
+              <div class="extracted">
+                <div class="tag">// extracted_profile</div>
+                <h1 class="name">Logeswaran K<span class="cursor"></span></h1>
+
+                <div class="role-row">
+                  <span class="chip accent">IT Student</span>
+                  <span class="chip">Frontend Developer</span>
+                  <span class="chip">Chennai, IN</span>
+                </div>
+
+                <p class="summary">
+                  Information Technology student with a solid foundation in HTML, CSS, JavaScript and modern frameworks —
+                  focused on building clear, efficient solutions to real-world problems, from parsing documents to
+                  shipping interactive frontends.
+                </p>
+
+                <div class="hero-cta">
+                  <a class="btn btn-primary" href="#projects">View projects →</a>
+                  <a class="btn btn-ghost" href="assets/Resume.pdf" target="_blank" rel="noopener">View resume ↗</a>
+                  <a class="btn btn-ghost" href="mailto:logeswaran312006@gmail.com">Get in touch</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="field"><span class="key">section</span><span class="punct">:</span> <span class="val">"technical_skills"</span></div>
+          <h2 class="section-title">What I work with</h2>
+          <p class="section-sub">Core languages, frameworks and tools across frontend, databases, and development workflow.</p>
+        </div>
+
+        <div class="skills-grid reveal">
+          <div class="skill-card">
+            <div class="field"><span class="key">category</span><span class="punct">:</span> <span class="val">"core"</span></div>
+            <div class="skill-list">
+              <span class="pill">Java</span>
+              <span class="pill">OOPS</span>
+              <span class="pill">DSA</span>
+              <span class="pill">DBMS</span>
+              <span class="pill">Frontend Dev</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="field"><span class="key">category</span><span class="punct">:</span> <span class="val">"frameworks_tools"</span></div>
+            <div class="skill-list">
+              <span class="pill">HTML5</span>
+              <span class="pill">CSS3</span>
+              <span class="pill">Git &amp; GitHub</span>
+              <span class="pill">Figma</span>
+              <span class="pill">Canva</span>
+              <span class="pill">MS Excel</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="field"><span class="key">category</span><span class="punct">:</span> <span class="val">"database"</span></div>
+            <div class="skill-list">
+              <span class="pill">SQL</span>
+              <span class="pill">MongoDB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="div" />
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="field"><span class="key">section</span><span class="punct">:</span> <span class="val">"projects"</span></div>
+          <h2 class="section-title">Things I've built</h2>
+          <p class="section-sub">Three projects spanning AI-assisted parsing, document automation, and frontend engineering.</p>
+        </div>
+
+        <div class="projects">
+          <div class="proj reveal">
+            <div class="proj-top">
+              <div class="proj-name">AI Resume Analyzer &amp; Job Platform <span style="color:var(--text-faint); font-weight:400; font-size:15px;">— ResuMate</span></div>
+              <span class="proj-tag">AI / Parsing</span>
+            </div>
+            <ul class="proj-points">
+              <li>Built an AI-based system to analyze resumes and generate ATS scores.</li>
+              <li>Developed features for job role recommendations and resume-based interview questions.</li>
+              <li>Implemented resume parsing to extract skills, experience, and key details.</li>
+            </ul>
+          </div>
+
+          <div class="proj reveal">
+            <div class="proj-top">
+              <div class="proj-name">AI Document Separator</div>
+              <span class="proj-tag">Automation</span>
+            </div>
+            <ul class="proj-points">
+              <li>Developed a system to automatically classify and separate bulk documents (ZIP/files).</li>
+              <li>Extracted key details — name, Aadhaar, and more — to organize documents by type.</li>
+              <li>Automated sorting of documents like PAN, Aadhaar, and mark sheets.</li>
+            </ul>
+          </div>
+
+          <div class="proj reveal">
+            <div class="proj-top">
+              <div class="proj-name">E-commerce Frontend Development</div>
+              <span class="proj-tag">Frontend</span>
+            </div>
+            <ul class="proj-points">
+              <li>Developed a responsive e-commerce frontend using HTML, CSS, and JavaScript.</li>
+              <li>Implemented interactive UI and ensured cross-device compatibility.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="div" />
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="two-col">
+          <div>
+            <div class="section-head reveal" style="margin-bottom:36px;">
+              <div class="field"><span class="key">section</span><span class="punct">:</span> <span class="val">"internship"</span></div>
+              <h2 class="section-title">Experience</h2>
+            </div>
+
+            <div class="entry reveal">
+              <div class="entry-role">Web Development Intern</div>
+              <div class="entry-org">EverShineTech Solution</div>
+              <ul>
+                <li>Assisted in developing and maintaining web application features using modern technologies.</li>
+                <li>Gained hands-on experience in frontend/backend development and real-world project workflows.</li>
+                <li>Improved problem-solving and coding skills through practical implementation.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <div class="section-head reveal" style="margin-bottom:36px;">
+              <div class="field"><span class="key">section</span><span class="punct">:</span> <span class="val">"education"</span></div>
+              <h2 class="section-title">Education</h2>
+            </div>
+
+            <div class="entry reveal">
+              <div class="entry-role">B.Tech, Information Technology</div>
+              <div class="entry-org">Rajalakshmi Engineering College, Chennai</div>
+              <div class="entry-meta">CGPA 6.9 (till 5th semester) · Sep 2023 – Present</div>
+            </div>
+
+            <div class="entry reveal">
+              <div class="entry-role">High School Education</div>
+              <div class="entry-org">Swami Vivekananda Matric Higher Secondary School</div>
+              <div class="entry-meta">Graduated with distinction · Apr 2023</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="div" />
+
+    <section id="certs">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="field"><span class="key">section</span><span class="punct">:</span> <span class="val">"certifications"</span></div>
+          <h2 class="section-title">Certifications</h2>
+        </div>
+
+        <div class="cert-grid reveal">
+          <div class="cert">
+            <div class="cert-icon">JV</div>
+            <div>
+              <div class="cert-name">Programming using Java</div>
+              <div class="cert-org">Infosys SpringBoard</div>
+            </div>
+          </div>
+          <div class="cert">
+            <div class="cert-icon">FE</div>
+            <div>
+              <div class="cert-name">Front End Web Developer</div>
+              <div class="cert-org">Infosys SpringBoard</div>
+            </div>
+          </div>
+          <div class="cert">
+            <div class="cert-icon">DB</div>
+            <div>
+              <div class="cert-name">MongoDB Essentials Training</div>
+              <div class="cert-org">LinkedIn Learning</div>
+            </div>
+          </div>
+          <div class="cert">
+            <div class="cert-icon">UX</div>
+            <div>
+              <div class="cert-name">UI / UX Designing</div>
+              <div class="cert-org">InternEzy</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="compact">
+      <div class="wrap">
+        <div class="contact-panel reveal">
+          <div class="field" style="justify-content:center;"><span class="key">status</span><span class="punct">:</span> <span class="val">"open_to_work"</span></div>
+          <h2 class="contact-title">Let's build something <span class="amber">real</span>.</h2>
+          <p class="contact-sub">Open to internships and frontend/full-stack opportunities. Reach out — I usually reply within a day.</p>
+          <div class="contact-links">
+            <a class="btn btn-primary" href="mailto:logeswaran312006@gmail.com">logeswaran312006@gmail.com</a>
+            <a class="btn btn-ghost" href="mailto:231001101@rajalakshmi.edu.in">231001101@rajalakshmi.edu.in</a>
+            <a class="btn btn-ghost" href="tel:+918248838692">+91 82488 38692</a>
+            <a class="btn btn-ghost" href="https://github.com/logeswaran31" target="_blank" rel="noopener">github.com/logeswaran31</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Built &amp; designed by Logeswaran K · Chennai</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
